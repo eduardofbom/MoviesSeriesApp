@@ -1,5 +1,8 @@
 package br.com.alura.screenmatch.model;
 
+import br.com.alura.screenmatch.exception.YearConversionException;
+import com.google.gson.annotations.SerializedName;
+
 public class Title implements Comparable<Title> {
     // Fields
     private String name;
@@ -21,6 +24,15 @@ public class Title implements Comparable<Title> {
         this.sumOfReviews = sumOfReviews;
         this.quantityOfReviews = quantityOfReviews;
         this.durationInMinutes = durationInMinutes;
+    }
+
+    public Title(TitleOmdb titleOmdb) {
+        this.name = titleOmdb.title();
+        if (titleOmdb.year().length() > 4) {
+            throw new YearConversionException("The 'year' wasn't converted because it has more than 04 characters.");
+        }
+        this.yearOfRelease = Integer.valueOf(titleOmdb.year());
+        this.durationInMinutes = Integer.valueOf(titleOmdb.runtime().replace(" min", ""));
     }
 
     // Getters
@@ -70,11 +82,16 @@ public class Title implements Comparable<Title> {
     }
 
     // ToString Method
+
+
     @Override
     public String toString() {
-        return name + "(" + yearOfRelease + ")";
+        return "Title{" +
+                "name='" + name + '\'' +
+                ", yearOfRelease=" + yearOfRelease +
+                ", durationInMinutes=" + durationInMinutes +
+                '}';
     }
-
 
     @Override
     public int compareTo(Title otherTitle) {

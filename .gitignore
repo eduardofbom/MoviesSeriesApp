@@ -4,6 +4,9 @@
 # Log file
 *.log
 
+# API keys and GitHub key
+keys.txt
+
 # BlueJ files
 *.ctxt
 

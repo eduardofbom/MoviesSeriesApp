@@ -1,8 +1,6 @@
-package br.com.alura.screenmatch.Calculations;
+package br.com.alura.screenmatch.calculations;
 
 
-import br.com.alura.screenmatch.model.Movie;
-import br.com.alura.screenmatch.model.Series;
 import br.com.alura.screenmatch.model.Title;
 
 

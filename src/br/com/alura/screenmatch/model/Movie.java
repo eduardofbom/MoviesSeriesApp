@@ -1,6 +1,6 @@
 package br.com.alura.screenmatch.model;
 
-import br.com.alura.screenmatch.Calculations.Classificable;
+import br.com.alura.screenmatch.calculations.Classificable;
 
 public class Movie extends Title implements Classificable {
     // SPECIFC FIELDS

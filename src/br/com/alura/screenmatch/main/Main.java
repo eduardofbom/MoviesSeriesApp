@@ -1,16 +1,13 @@
-package br.com.alura.screenmatch.App;
+package br.com.alura.screenmatch.main;
 
-import br.com.alura.screenmatch.model.Title;
 import br.com.alura.screenmatch.model.Movie;
 import br.com.alura.screenmatch.model.Series;
 import br.com.alura.screenmatch.model.Episode;
 
-import br.com.alura.screenmatch.Calculations.CalculatorOfTime;
-import br.com.alura.screenmatch.Calculations.RecommendationFilter;
+import br.com.alura.screenmatch.calculations.CalculatorOfTime;
+import br.com.alura.screenmatch.calculations.RecommendationFilter;
 
 import java.util.ArrayList;
-import java.util.Collections;
-import java.util.Comparator;
 
 public class Main {
     public static void main(String[] args) {

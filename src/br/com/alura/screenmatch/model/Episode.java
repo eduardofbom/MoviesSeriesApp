@@ -1,7 +1,6 @@
 package br.com.alura.screenmatch.model;
 
-import br.com.alura.screenmatch.Calculations.Classificable;
-import br.com.alura.screenmatch.model.Series;
+import br.com.alura.screenmatch.calculations.Classificable;
 
 public class Episode implements Classificable {
     // FIELDS

@@ -1,4 +1,4 @@
-package br.com.alura.screenmatch.Calculations;
+package br.com.alura.screenmatch.calculations;
 
 public class RecommendationFilter {
     // FIELDS
