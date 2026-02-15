@@ -28,11 +28,21 @@ public class Title implements Comparable<Title> {
 
     public Title(TitleOmdb titleOmdb) {
         this.name = titleOmdb.title();
-        if (titleOmdb.year().length() > 4) {
-            throw new YearConversionException("The 'year' wasn't converted because it has more than 04 characters.");
+        try {
+            if (titleOmdb.year().length() > 4) {
+                throw new YearConversionException("The 'year' wasn't converted because it has more than 04 characters.");
+            }
+            this.yearOfRelease = Integer.valueOf(titleOmdb.year());
+        } catch (NullPointerException e) {
+            System.out.println("EXCEPTION: " + e.getMessage());
+            this.yearOfRelease = 0;
         }
-        this.yearOfRelease = Integer.valueOf(titleOmdb.year());
-        this.durationInMinutes = Integer.valueOf(titleOmdb.runtime().replace(" min", ""));
+        try {
+            this.durationInMinutes = Integer.valueOf(titleOmdb.runtime().replace(" min", ""));
+        } catch (NullPointerException e) {
+            System.out.println("EXCEPTION: " + e.getMessage());
+            this.durationInMinutes = 0;
+        }
     }
 
     // Getters

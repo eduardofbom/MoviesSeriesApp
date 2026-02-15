@@ -1,0 +1,34 @@
+[
+  {
+    "Name": "Dogville",
+    "YearOfRelease": 2003,
+    "IncludedInPlan": false,
+    "SumOfReviews": 0.0,
+    "QuantityOfReviews": 0,
+    "DurationInMinutes": 171
+  },
+  {
+    "Name": "Matrix",
+    "YearOfRelease": 1993,
+    "IncludedInPlan": false,
+    "SumOfReviews": 0.0,
+    "QuantityOfReviews": 0,
+    "DurationInMinutes": 60
+  },
+  {
+    "Name": "Inside Out",
+    "YearOfRelease": 2015,
+    "IncludedInPlan": false,
+    "SumOfReviews": 0.0,
+    "QuantityOfReviews": 0,
+    "DurationInMinutes": 95
+  },
+  {
+    "Name": "Ice Age",
+    "YearOfRelease": 2002,
+    "IncludedInPlan": false,
+    "SumOfReviews": 0.0,
+    "QuantityOfReviews": 0,
+    "DurationInMinutes": 81
+  }
+]
